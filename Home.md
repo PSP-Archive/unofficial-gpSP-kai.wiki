@@ -160,6 +160,35 @@ place a .SAV in your rom directory.
 
 **Note : Other games are working great.**
 
+## Configuration Setting
+
+<ins>**Graphics & Sounds:**</ins>
+
+Display Scaling: Scaled 3:2
+Screen Filtering: Yes
+TV Output Ratio: ratio 4:3
+TV Output Interlace: progressive
+Frameskip Type: Automatic
+Frameskip Value: 0 or 1*
+Frameskip Varation: Random
+Audio Output: Yes
+Audio Buffer: 4096 Bytes
+Scale: 100
+
+<ins>**Language and Other Options:**</ins>
+
+Clock Speed: 333Mhz
+Update backup: Exit Only
+Enable "HOME": No
+Language: English
+Fake Fat: No
+Boot Mode: Game Cart
+
+Also you should check your VSH Menu. Press Select on the XMB and ensure your clockspeed 333/166.
+
+
+**Note** : Use 0 for Frameskip Value if you can for the smoothest experience, if there is audio tearing change it to 1. The random skip variation should help smooth things out if you need to use a Frameskip Value of 1.
+
 ## PPSSPP
 
 <b><i>Uo gpSP kai Show blue screen fix</b></i>
